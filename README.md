@@ -55,9 +55,9 @@ The default model is "claude-sonnet-4-5" and the default max_tokens is 64000 (sp
 ```
 
 
-The script will list all the concepts being proposed for each concept category. At the end, it will show the filename of the propoesd concepts set, in the format "concepts_validated_<date>_<daytime>.json". For example:
+The script will list all the concepts being proposed for each concept category. At the end, it will show the filename of the propoesd concepts set. For example:
 ```Code Snippet
-Wrote validated concepts -> CBM/output/concepts_validated_20260818_064924.json
+Wrote validated concepts -> CBM/output/concepts_validated_<date>_<daytime>.json
 ```
 
 3. Copy the concept json file name and run the forecaster training script. A few key points: n_subwindows should be exactly the same as in the concept proposal pipeline, residual_dim controls the dimension of residual connection (set it to 0 if you want to disable residual connection).
