@@ -15,6 +15,7 @@ To set up the environment and install all dependencies, run:
 
 ```bash
 pip install -r requirements.txt
+pip install anthropic
 ```
 
 ## 🚀 Usage
@@ -33,7 +34,7 @@ n_subwindows denotes how many sub-windows you want to have for the forecast hori
 2. To run the LLM concept proposal pipeline, import your Claude API:
 
 ```bash
-os.environ['ANTHROPIC_API_KEY'] = "sk-ant-api..."
+export ANTHROPIC_API_KEY="sk-ant-api..."
 ```
 
 Then run the concept proposal pipeline:
@@ -47,7 +48,7 @@ python CBM/concept_proposer/propose_concepts.py \
     --output_dir CBM/output
 ```
 
-The script will list all the concepts being proposed for each concept category. At the end, it will show the filename of the propoesd concepts set. For example:
+The script will list all the concepts being proposed for each concept category. At the end, it will show the filename of the propoesd concepts set, in the format "concepts_validated_<date>_<daytime>.json". For example:
 ```Code Snippet
 Wrote validated concepts -> CBM/output/concepts_validated_20260818_064924.json
 ```
@@ -56,7 +57,7 @@ Wrote validated concepts -> CBM/output/concepts_validated_20260818_064924.json
 ```bash
 python CBM/train_cbm.py \
     --dataset            ./dataset/PRSA_Data/Aotizhongxin.csv \
-    --concepts_path      ./CBM/output/concepts_validated_20260818_064924.json \
+    --concepts_path      ./CBM/output/concepts_validated_<date>_<daytime>.json \
     --segments_path      ./preprocessing/output/Aotizhongxin/Aotizhongxin_full_segments.json \
     --val_segments_path  ./preprocessing/output/Aotizhongxin/Aotizhongxin_full_segments_vali.json \
     --test_segments_path ./preprocessing/output/Aotizhongxin/Aotizhongxin_full_segments_test.json \
