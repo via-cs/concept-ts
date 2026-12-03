@@ -40,7 +40,7 @@ def _get_client() -> "anthropic.Anthropic":
 
 def call_claude(prompt: str, system_prompt: str = "",
                 model: str = "claude-sonnet-4-20250514",
-                max_tokens: int = 8192) -> str:
+                max_tokens: int = 64000) -> str:
     client = _get_client()
     kwargs = {
         "model": model,

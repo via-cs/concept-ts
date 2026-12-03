@@ -51,7 +51,7 @@ DEFAULT_MODEL = "claude-sonnet-4-5"
 def call_claude(prompt: str,
                 system_prompt: str = "",
                 model: str = DEFAULT_MODEL,
-                max_tokens: int = 16384) -> str:
+                max_tokens: int = 64000) -> str:
     """One-shot call. Returns the assistant message text."""
     client = _get_client()
     kwargs = {
