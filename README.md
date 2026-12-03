@@ -48,6 +48,13 @@ python CBM/concept_proposer/propose_concepts.py \
     --output_dir CBM/output
 ```
 
+The default model is "claude-sonnet-4-5" and the default max_tokens is 64000 (specifies the maximum number of output tokens that Claude is allowed to generate in a single API call), if you need to change the model type or max_tokens, you can use additional parameters. For example:
+```bash
+--model "claude-sonnet-4-5"
+--max_tokens 64000
+```
+
+
 The script will list all the concepts being proposed for each concept category. At the end, it will show the filename of the propoesd concepts set, in the format "concepts_validated_<date>_<daytime>.json". For example:
 ```Code Snippet
 Wrote validated concepts -> CBM/output/concepts_validated_20260818_064924.json
