@@ -82,7 +82,12 @@ python CBM/train_cbm.py \
 ## ✍️ Citation
 If you find our work or code useful in your research, please consider citing:
 
-```Code Snippet
-@article{
+```bibtex
+@article{jiang2026conceptts,
+  title={ConceptTS: LLM-Guided Concept Bottlenecks for Interpretable Multivariate Time-Series Forecasting},
+  author={Jiang, Yichen and Chen, Yueqiao and Liu, Dongyu},
+  journal={arXiv preprint arXiv:2608.21277},
+  year={2026},
+  url={https://arxiv.org/abs/2608.21277}
 }
 ```
